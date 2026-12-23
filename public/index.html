@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARCHITECTURA — Architecture Beyond Boundaries</title>
+  <meta name="description" content="Discover Spaces. Understand Design. Shape Tomorrow. An editorial full-stack platform for architectural discovery, learning, innovation, and community." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="ARCHITECTURA Home">
+        <span class="brand-wordmark">ARCHITECTURA</span>
+        <span class="brand-tag">Beyond Boundaries</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#styles">Styles</a>
+        <a href="#academy">Academy</a>
+        <a href="#masterpieces">Icons</a>
+        <a href="#world">World</a>
+        <a href="#diagrams">Diagrams</a>
+        <a href="#materials">Materials</a>
+        <a href="#future">Future</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#journal">Journal</a>
+        <a href="#quizzes">Quiz</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="open-search-btn" aria-label="Search ARCHITECTURA">Search</button>
+        <button type="button" class="icon-btn" id="auth-nav-btn">Sign In</button>
+        <button type="button" class="icon-btn" id="dashboard-nav-btn" hidden>Dashboard</button>
+        <button type="button" class="icon-btn" id="admin-nav-btn" hidden>Admin</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#styles">Styles</a>
+      <a href="#academy">Academy</a>
+      <a href="#masterpieces">Masterpieces</a>
+      <a href="#studio">Studio</a>
+      <a href="#world">World Map</a>
+      <a href="#diagrams">Diagrams</a>
+      <a href="#materials">Materials Lab</a>
+      <a href="#future">Future</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#journal">Journal</a>
+      <a href="#quizzes">Quizzes</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. IMMERSIVE HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <svg class="hero-wireframe" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="120" y1="0" x2="120" y2="900" stroke="#D8C6A5" stroke-width="0.7" />
+        <line x1="1320" y1="0" x2="1320" y2="900" stroke="#D8C6A5" stroke-width="0.7" />
+        <line x1="0" y1="680" x2="1440" y2="680" stroke="#F5F4F0" stroke-width="0.6" />
+        <path d="M880 80 L1320 210 L1180 680 L760 540 Z" fill="none" stroke="#D8C6A5" stroke-width="1" />
+        <path d="M960 180 L1380 310 L1260 760 L860 620 Z" fill="none" stroke="#B66D50" stroke-width="0.8" />
+        <rect x="120" y="140" width="240" height="240" fill="none" stroke="#F5F4F0" stroke-width="0.6" />
+      </svg>
+
+      <div class="container hero-content">
+        <span class="eyebrow">Architecture Beyond Boundaries &middot; Discover Spaces. Understand Design. Shape Tomorrow.</span>
+        <h1 class="hero-title">
+          ARCHITECTURE IS NOT JUST ABOUT BUILDINGS.
+          <span>It’s about the way we experience space.</span>
+        </h1>
+        <p class="hero-desc">
+          Explore extraordinary spaces, discover architectural movements, learn design principles and understand the art and science behind the built environment.
+        </p>
+        <div class="hero-cta">
+          <a href="#styles" class="btn btn-primary">Explore Architecture</a>
+          <a href="#academy" class="btn btn-ghost-light">Start Learning</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>12</strong><span>Architectural Styles</span></div>
+          <div><strong>06</strong><span>Academy Modules</span></div>
+          <div><strong>10</strong><span>Global Icons</span></div>
+          <div><strong>08</strong><span>Material Studies</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ARCHITECTURAL STYLES -->
+    <section class="section section-light" id="styles">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">01 / Movements &amp; Philosophy</span>
+            <h2 class="display-title">Explore Architectural Styles</h2>
+            <p class="lead">Trace how climate, structural invention, and human philosophy shaped twelve defining architectural languages.</p>
+          </div>
+          <span class="section-num">12 MOVEMENTS</span>
+        </div>
+
+        <div class="tab-bar" id="style-filter-bar">
+          <button type="button" class="tab-btn active" data-style-filter="all">All Styles</button>
+          <button type="button" class="tab-btn" data-style-filter="historical">Historical</button>
+          <button type="button" class="tab-btn" data-style-filter="modern">Modern &amp; Minimal</button>
+          <button type="button" class="tab-btn" data-style-filter="future">Sustainable &amp; Future</button>
+        </div>
+
+        <div class="styles-grid" id="styles-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03. LEARNING ACADEMY -->
+    <section class="section section-dark" id="academy">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 / Architectural Education</span>
+            <h2 class="display-title">LEARN THE LANGUAGE OF ARCHITECTURE.</h2>
+            <p class="lead">Six structured modules covering fundamentals, technical drawing, planning, materials, digital workflows, and future cities. Sign in to persist your progress in SQLite.</p>
+          </div>
+          <span class="section-num" id="academy-overall-progress">0% COMPLETE</span>
+        </div>
+
+        <div class="academy-layout">
+          <div class="module-list" id="module-list" role="tablist" aria-label="Learning Modules"></div>
+          <div class="module-detail" id="module-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. ICONIC MASTERPIECES -->
+    <section class="section section-sand" id="masterpieces">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 / Global Gallery</span>
+            <h2 class="display-title">Iconic Architectural Masterpieces</h2>
+            <p class="lead">Scroll horizontally through ten landmark works defining structural daring, poetic daylight, and cultural identity. Click any icon for its full dossier.</p>
+          </div>
+          <span class="section-num">10 ICONS &rarr;</span>
+        </div>
+
+        <div class="horizontal-scroll" id="masterpieces-track"></div>
+      </div>
+    </section>
+
+    <!-- 05. DESIGN STUDIO -->
+    <section class="section section-olive" id="studio">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 / Creative Workspace</span>
+            <h2 class="display-title">Architectural Design Studio</h2>
+            <p class="lead">Curated spatial concepts across residential, civic, interior, landscape, micro-living, and regenerative typologies.</p>
+          </div>
+          <span class="section-num">07 DISCIPLINES</span>
+        </div>
+
+        <div class="studio-grid" id="studio-grid"></div>
+      </div>
+    </section>
+
+    <!-- 06. WORLD MAP -->
+    <section class="section section-dark" id="world">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">05 / Cultural Geography</span>
+            <h2 class="display-title">Architecture Around the World</h2>
+            <p class="lead">Select a region on the interactive world map to uncover traditional wisdom, contemporary landmarks, and local spatial identities.</p>
+          </div>
+          <span class="section-num">06 REGIONS</span>
+        </div>
+
+        <div class="world-layout">
+          <div class="world-map-frame" id="world-map-frame"></div>
+          <div class="region-panel" id="region-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. DIAGRAMS & VISUAL LEARNING -->
+    <section class="section section-light" id="diagrams">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">06 / Technical Graphics</span>
+            <h2 class="display-title">Architectural Diagrams &amp; Visual Learning</h2>
+            <p class="lead">Clean editorial illustrations breaking down sections, floor plans, load paths, geometry, sun angles, ventilation, and circular systems.</p>
+          </div>
+          <span class="section-num">09 PLATES</span>
+        </div>
+
+        <div class="diagrams-grid" id="diagrams-grid"></div>
+      </div>
+    </section>
+
+    <!-- 08. MATERIAL EXPLORATION LAB -->
+    <section class="section section-dark" id="materials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 / Tectonics &amp; Craft</span>
+            <h2 class="display-title">Material Exploration Lab</h2>
+            <p class="lead">Inspect structural properties, applications, advantages, trade-offs, and landmark examples across eight foundational building materials.</p>
+          </div>
+          <span class="section-num">08 SPECIMENS</span>
+        </div>
+
+        <div class="materials-layout">
+          <div>
+            <div class="material-hero-img">
+              <img src="assets/material-samples.jpg" alt="Studio macro flat-lay of architectural concrete, fluted travertine, brick, charred cedar, steel I-beam, and glass prism on obsidian slate" loading="lazy" />
+            </div>
+            <div class="material-grid" id="material-list"></div>
+          </div>
+          <div class="material-detail" id="material-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. INNOVATION & FUTURE -->
+    <section class="section section-dark" id="future" style="background: linear-gradient(180deg, #0D0F12 0%, #15191D 100%);">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">08 / Speculative Frontiers</span>
+            <h2 class="display-title">DESIGNING THE WORLD THAT DOESN’T EXIST YET.</h2>
+            <p class="lead">Where artificial intelligence, robotic fabrication, living ecosystems, and adaptive reuse converge to reimagine tomorrow’s cities.</p>
+          </div>
+          <span class="section-num">09 HORIZONS</span>
+        </div>
+
+        <div class="future-grid" id="future-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. COMMUNITY PROJECT SHOWCASE -->
+    <section class="section section-light" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">09 / Community Gallery</span>
+            <h2 class="display-title">Architectural Project Showcase</h2>
+            <p class="lead">Real full-stack submissions saved in SQLite. Upload your drawings or concepts, like, favorite, and discuss projects with peers.</p>
+          </div>
+          <button type="button" class="btn btn-dark" id="open-upload-btn">+ Submit Project</button>
+        </div>
+
+        <div class="showcase-grid" id="showcase-grid"></div>
+      </div>
+    </section>
+
+    <!-- 11. KNOWLEDGE HUB & JOURNAL -->
+    <section class="section section-sand" id="journal">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">10 / Editorial Magazine</span>
+            <h2 class="display-title">Knowledge Hub &amp; Architecture Journal</h2>
+            <p class="lead">Essays, case studies, design philosophies, sustainability research, and studio guides — managed via the live Admin CMS.</p>
+          </div>
+          <span class="section-num">LIVE ARCHIVE</span>
+        </div>
+
+        <div class="journal-grid" id="journal-grid"></div>
+      </div>
+    </section>
+
+    <!-- 12. QUIZZES & CHALLENGES -->
+    <section class="section section-dark" id="quizzes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">11 / Interactive Assessment</span>
+            <h2 class="display-title">Quizzes &amp; Learning Challenges</h2>
+            <p class="lead">Test your eye for styles, landmarks, drawing conventions, and materials. Scores are graded server-side and earn badges inside your dashboard.</p>
+          </div>
+          <span class="section-num">SERVER-GRADED</span>
+        </div>
+
+        <div class="tab-bar" id="quiz-category-bar">
+          <button type="button" class="tab-btn active" data-quiz-cat="Mixed Challenge">Mixed Challenge</button>
+          <button type="button" class="tab-btn" data-quiz-cat="Styles">Styles</button>
+          <button type="button" class="tab-btn" data-quiz-cat="Buildings">Buildings</button>
+          <button type="button" class="tab-btn" data-quiz-cat="Terminology">Terminology</button>
+          <button type="button" class="tab-btn" data-quiz-cat="Materials">Materials</button>
+        </div>
+
+        <div class="quiz-box" id="quiz-box"></div>
+      </div>
+    </section>
+
+    <!-- 13. ABOUT -->
+    <section class="section section-light" id="about">
+      <div class="container split-2 reveal">
+        <div>
+          <span class="eyebrow">12 / Our Mission</span>
+          <h2 class="display-title">WE BELIEVE ARCHITECTURE SHOULD BE EXPLORED, UNDERSTOOD AND EXPERIENCED.</h2>
+        </div>
+        <div>
+          <p class="lead" style="margin-top:0;">
+            ARCHITECTURA was created to dissolve the barrier between elite architectural archives and curious minds everywhere.
+          </p>
+          <p style="color:#464A4D;">
+            Whether you are sketching your very first floor plan, studying structural timber engineering, or admiring how afternoon light washes across raw concrete, this platform unites editorial storytelling, technical literacy, and collaborative experimentation in one living digital museum.
+          </p>
+          <div class="chip-row" style="margin-top:1.4rem;">
+            <span class="chip">Open Learning</span>
+            <span class="chip">Climate Literacy</span>
+            <span class="chip">Spatial Curiosity</span>
+            <span class="chip">Global Voices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. CONTACT, COMMUNITY & FAQ -->
+    <section class="section section-sand" id="contact">
+      <div class="container split-2">
+        <div>
+          <span class="eyebrow">13 / Dialogue &amp; Community</span>
+          <h2 class="display-title">Connect with the Editorial Desk</h2>
+          <p style="color:#464A4D;">Collaborate on essays, propose university partnerships, or send feedback. Every submission is stored in our database and visible inside the Admin Dashboard.</p>
+
+          <form class="form-stack" id="contact-form" style="margin-top:1.5rem;">
+            <input type="text" name="name" placeholder="Your full name" required />
+            <input type="email" name="email" placeholder="you@studio.org" required />
+            <select name="topic">
+              <option>General Inquiry</option>
+              <option>Editorial Collaboration</option>
+              <option>University / Studio Partnership</option>
+              <option>Submit Case Study</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="Tell us about your project, question, or idea..." required></textarea>
+            <button type="submit" class="btn btn-dark">Send Message</button>
+            <p id="contact-status" style="margin:0;font-weight:600;color:var(--olive);"></p>
+          </form>
+        </div>
+
+        <div>
+          <span class="eyebrow">Newsletter Dispatch</span>
+          <h3>Weekly essays, diagrams &amp; spatial briefs.</h3>
+          <form class="form-stack" id="newsletter-form" style="margin:1rem 0 2.2rem;">
+            <input type="text" name="name" placeholder="First name" />
+            <input type="email" name="email" placeholder="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe to Dispatch</button>
+            <p id="newsletter-status" style="margin:0;font-weight:600;color:var(--olive);"></p>
+          </form>
+
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <details class="faq-item" open>
+            <summary>Is ARCHITECTURA really full-stack?</summary>
+            <p>Yes. It runs on a real Node.js REST API backed by SQLite with scrypt password hashing, HTTP-only sessions, progress tracking, uploads, likes, comments, server-graded quizzes, and a role-gated Admin CMS.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I try the member and admin features?</summary>
+            <p>Click <strong>Sign In</strong> in the navigation bar to create your own account, or sign in with the seeded demo member (<code>maya@architectura.org</code> / <code>Studio2026!</code>) or admin (<code>admin@architectura.org</code> / <code>Admin2026!</code>).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I upload my own architectural concepts?</summary>
+            <p>Yes — once signed in, use <strong>+ Submit Project</strong> in the Showcase section to upload project metadata and an image (PNG/JPG/WebP up to 4 MB).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-wordmark">ARCHITECTURA</span>
+        <p style="font-size:0.88rem;max-width:34ch;margin-top:0.8rem;">Discover Spaces. Understand Design. Shape Tomorrow. A full-stack editorial platform for architectural exploration and education.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#styles">Architectural Styles</a></li>
+          <li><a href="#masterpieces">Global Masterpieces</a></li>
+          <li><a href="#world">World Map</a></li>
+          <li><a href="#materials">Material Lab</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#academy">Learning Academy</a></li>
+          <li><a href="#diagrams">Technical Diagrams</a></li>
+          <li><a href="#quizzes">Quizzes &amp; Challenges</a></li>
+          <li><a href="#journal">Architecture Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#showcase">Community Showcase</a></li>
+          <li><a href="#future">Innovation &amp; Future</a></li>
+          <li><a href="#about">About the Platform</a></li>
+          <li><a href="#contact">Contact &amp; Dispatch</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 ARCHITECTURA &mdash; Architecture Beyond Boundaries.</span>
+      <span>Built with Node.js, SQLite &amp; Editorial Web Craft</span>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Modal Backdrop -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal-dialog" id="modal-dialog" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data-visuals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
